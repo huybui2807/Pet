@@ -1,0 +1,4 @@
+package com.example.pet.exception;
+
+public class EmailAlreadyExistsException EXTENDS RuntimeException {
+}

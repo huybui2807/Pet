@@ -1,0 +1,26 @@
+package com.example.pet.dto.request;
+
+
+import jakarta.validation.constraints.*;
+import lombok.*;
+
+
+
+@Data
+@Getter
+@Setter
+public class UserRequest {
+    @Email @NotBlank
+    private String email;
+
+    @NotBlank @Size(min = 6, max = 100)
+    private String password;
+
+    @NotBlank
+    private String fullName;
+
+    private String status;
+    // ACTIVE/INACTIVE...
+    private String role;   // USER/ADMIN...
+}
+
